@@ -1,31 +1,58 @@
-import json,glob,math,collections,sys
-D="/Users/talip/Desktop/pang/research_notes/Pangram 4.1 bounty strategies/public_report_json"
-groups=collections.defaultdict(list); docs=[]
-for f in glob.glob(D+"/*.json"):
-    try: j=json.load(open(f))
-    except Exception: continue
-    rp=j.get("response_payload") or {}
-    if str(rp.get("version"))!="4.1": continue
-    ws=rp.get("windows") or []
-    fh=rp.get("fraction_human",0); fa=rp.get("fraction_ai",0)+rp.get("fraction_ai_assisted",0)
-    kind="humandoc" if fh>=0.999 else ("aidoc" if fa>=0.75 else "mixeddoc")
-    docs.append((kind,rp.get("word_count"),f.split("/")[-1][:8]))
-    for w in ws:
-        al=w.get("ai_likelihood")
-        if al is None: continue
-        groups[(kind,w.get("label"))].append((al,w.get("word_count"),w.get("class_probabilities"),w.get("humanizer_score"),w.get("calibrated_confidence"),f.split("/")[-1][:8]))
-print(collections.Counter(k for k,_,_ in docs))
-def L(x): return -99 if x<=0 else math.log10(x)
-bins=[-99,-30,-20,-15,-12,-10,-8,-6,-4,-3,-2,-1,-0.3,0.01]
-for k,v in sorted(groups.items(),key=lambda kv:str(kv[0])):
-    ls=sorted(L(a[0]) for a in v)
-    h=[0]*(len(bins)-1)
-    for x in ls:
-        for i in range(len(bins)-1):
-            if bins[i]<=x<bins[i+1]: h[i]+=1;break
-    q=lambda p: ls[int(p*(len(ls)-1))]
-    print(k,"n",len(ls),"q10 %.1f med %.1f q90 %.1f max %.2f"%(q(.1),q(.5),q(.9),ls[-1]),"hist",h)
-print("bins",bins)
-ex=groups[("humandoc","Human")][:3]+groups[("aidoc","Human")][:3]+groups[("aidoc","AI")][:2]
-for e in ex: print(e)
-print("labels:",collections.Counter(k[1] for k in groups))
+"""Summarize local Pangram 4.1 window scores by document and window label."""
+
+import json
+import math
+from collections import Counter, defaultdict
+from pathlib import Path
+
+
+REPORTS = Path(__file__).resolve().parents[1] / "research" / "snapshots"
+EDGES = [-99, -30, -20, -15, -12, -10, -8, -6, -4, -3, -2, -1, -0.3, 0.01]
+
+
+def document_group(payload):
+    if payload["fraction_human"] >= 0.999:
+        return "Human ≥99.9%"
+    if payload["fraction_ai"] + payload["fraction_ai_assisted"] >= 0.75:
+        return "AI + assisted ≥75%"
+    return "Other"
+
+
+def log_score(value):
+    # Preserve the original histogram's sentinel for an exact zero.
+    return -99 if value == 0 else math.log10(value)
+
+
+def main():
+    counts = Counter()
+    groups = defaultdict(list)
+    for path in sorted(REPORTS.glob("*.json")):
+        payload = json.loads(path.read_text(encoding="utf-8")).get("response_payload") or {}
+        if str(payload.get("version")) != "4.1":
+            continue
+        group = document_group(payload)
+        counts[group] += 1
+        for window in payload.get("windows") or []:
+            value = window.get("ai_likelihood")
+            if value is not None:
+                groups[group, window["label"]].append(log_score(value))
+
+    if not counts:
+        raise SystemExit(f"No version 4.1 reports found in {REPORTS}")
+    print(f"{sum(counts.values())} archived Pangram 4.1 documents")
+    for group, n in sorted(counts.items()):
+        print(f"  {n:3}  {group}")
+    print("\nAll scored windows, log10 scale (-99 represents zero)")
+    print("Histogram edges", EDGES)
+    print(f"{'Document group':<20} {'Window label':<15} {'N':>5}  {'P10':>6} {'P50':>6} {'P90':>6} {'Max':>6}  Histogram")
+    for (group, label), values in sorted(groups.items()):
+        values.sort()
+        bins = [sum(lo <= x < hi for x in values) for lo, hi in zip(EDGES, EDGES[1:])]
+        # Use the same lower order statistic as the original exploratory script.
+        q = [values[int(p * (len(values) - 1))] for p in (0.1, 0.5, 0.9, 1)]
+        print(f"{group:<20} {label:<15} {len(values):5}  " +
+              " ".join(f"{n:6.2f}" for n in q) + f"  {bins}")
+
+
+if __name__ == "__main__":
+    main()

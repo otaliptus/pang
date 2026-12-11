@@ -246,7 +246,7 @@ For reproducing the input, omit page furniture, join wrapped lines inside a para
 
 ## Long Turkish poetry tested locally on 2 December 2026
 
-**318 distinct passages from 65 Turkish-language poetry records were scored offline with two detectors. None reached 75% on both.** One passage reached 75% on XLM-R alone and fell to 55.60% when the same text was split into nine chunks. No Pangram check was run and this round cost zero credits. [All 318 results, including per-chunk scores](Turkish-poetry-local-results.csv)
+**318 distinct passages from 65 Turkish-language poetry records were scored offline with two detectors. None reached 75% on both.** One passage reached 75% on XLM-R alone and fell to 55.60% when the same text was split into nine chunks. No Pangram check was run and this round cost zero credits. The referenced file `Turkish-poetry-local-results.csv` was missing from the archive.
 
 ### Two passages from Nâzım Hikmet’s *Kuvâyi Milliye*
 
