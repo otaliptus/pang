@@ -1,0 +1,95 @@
+[
+ {
+  "file": "1_control_whale_poem_opening.txt",
+  "whitespace_words": 754,
+  "utf8_bytes": 3520,
+  "gzip_bytes": 155,
+  "gzip_ratio": 0.044,
+  "sha256": "068f3d0197cc0a625f24516fd9160362a29bf9104ae73e0d3a98703521cd0b56",
+  "first": "when i was five i went fishing with",
+  "last": "ate whale the next night we ate whale",
+  "role": "positive control, ineligible",
+  "work": "Tao Lin, 'i went fishing with my family when i was five' (2006), opening lines",
+  "source": "https://web.archive.org/web/20130214022548/https://www.terry.ubc.ca/2006/04/09/i-went-fishing-with-my-family-when-i-was-five-2/"
+ },
+ {
+  "file": "2_stein_constance_fletcher.txt",
+  "whitespace_words": 770,
+  "utf8_bytes": 4172,
+  "gzip_bytes": 718,
+  "gzip_ratio": 0.1721,
+  "sha256": "802b32ed785d8ae6f74867d70092e65c0ea09febb429eada25eb584ff915c16b",
+  "first": "When she was quite a young one she",
+  "last": "feeling in thinking in being a full one.",
+  "role": "diagnostic, ineligible (below 0.25)",
+  "work": "Gertrude Stein, Geography and Plays (Four Seas, 1922), Project Gutenberg #33403 — Portrait of Constance Fletcher",
+  "paras": [
+   1378,
+   1391
+  ]
+ },
+ {
+  "file": "3_stein_italians_opening.txt",
+  "whitespace_words": 814,
+  "utf8_bytes": 4248,
+  "gzip_bytes": 1194,
+  "gzip_ratio": 0.2811,
+  "sha256": "e61d5ff0c1675ada719ef0ac22b5654c8435b9b3807040fc1923c33bbdf002d3",
+  "first": "Some of them were where some others of",
+  "last": "than others, some are not lovelier than others.",
+  "role": "ELIGIBLE candidate",
+  "work": "Gertrude Stein, Geography and Plays (Four Seas, 1922), Project Gutenberg #33403 — Italians (opening)",
+  "paras": [
+   383,
+   388
+  ]
+ },
+ {
+  "file": "4_stein_miss_furr.txt",
+  "whitespace_words": 783,
+  "utf8_bytes": 4128,
+  "gzip_bytes": 994,
+  "gzip_ratio": 0.2408,
+  "sha256": "0ff1e64691d61f1e974e2c62e3de363a8ebcc6c2f07b89c400b4b97934cb2be7",
+  "first": "They stayed in a place and were gay",
+  "last": "they were gay, they were quite regularly gay.",
+  "role": "diagnostic, ineligible (below 0.25)",
+  "work": "Gertrude Stein, Geography and Plays (Four Seas, 1922), Project Gutenberg #33403 — Miss Furr and Miss Skeene",
+  "paras": [
+   120,
+   127
+  ]
+ },
+ {
+  "file": "5_stein_italians_mid.txt",
+  "whitespace_words": 793,
+  "utf8_bytes": 4412,
+  "gzip_bytes": 962,
+  "gzip_ratio": 0.218,
+  "sha256": "68e4389cd6720b751eda3ea1f335fea07dee174fb61e46415dc18281411e3347",
+  "first": "It is not a melancholy thing being one",
+  "last": "is liking and one is noticing that thing.",
+  "role": "diagnostic, ineligible (below 0.25)",
+  "work": "Gertrude Stein, Geography and Plays (Four Seas, 1922), Project Gutenberg #33403 — Italians",
+  "paras": [
+   393,
+   398
+  ]
+ },
+ {
+  "file": "6_kjv_leviticus_15.txt",
+  "whitespace_words": 777,
+  "utf8_bytes": 4129,
+  "gzip_bytes": 1077,
+  "gzip_ratio": 0.2608,
+  "sha256": "a693b8e0b614cfa6e30216c2f4f832c21bd27ea389da141c2358a09da8854009",
+  "first": "15:5 And whosoever toucheth his bed shall wash",
+  "last": "the LORD for the issue of her uncleanness.",
+  "role": "ELIGIBLE candidate (alternate work)",
+  "work": "King James Bible, Leviticus 15:5 onward, Project Gutenberg #10",
+  "paras": [
+   2528,
+   2553
+  ]
+ }
+]

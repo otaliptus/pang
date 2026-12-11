@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="en-us" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+<script>digitalData = {
+    "page": {
+        "category": [],
+        "pageInfo": {
+            "language": "en-US",
+            "country": "US",
+            "publisher": "IBM Corporation",
+            "version": "v18",
+            "ibm": {
+                "contentDelivery": "Drupal 8",
+                "contentProducer": "2558056 - Article",
+                "owner": "Carrie Crabtree/Ottawa/IBM",
+                "siteID": "DRUPAL",
+                "contactModuleConfiguration": {
+                    "contactInformationBundleKey": {
+                        "focusArea": "Hybrid Cloud - Cloud SW - all other",
+                        "languageCode": "en",
+                        "regionCode": "US"
+                    },
+                    "contactModuleTranslationKey": {
+                        "languageCode": "en",
+                        "regionCode": "US"
+                    }
+                },
+                "config": {
+                    "masthead": {
+                        "type": "alternate"
+                    },
+                    "footer": {
+                        "type": "alternate"
+                    }
+                }
+            },
+            "publishDate": "2020-07-15",
+            "effectiveDate": "2020-07-15",
+            "expiryDate": "2024-07-15"
+        }
+    }
+}</script>
+<meta name="geo.country" content="ZZ" />
+<meta name="twitter:card" content="summary" />
+<link rel="canonical" href="https://www.ibm.com/cloud/learn/machine-learning" />
+<meta name="robots" content="index, follow" />
+<meta name="description" content="Machine learning focuses on applications that learn from experience and improve their decision-making or predictive accuracy over time." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://www.ibm.com/cloud/learn/machine-learning" />
+<meta property="og:title" content="What is Machine Learning?" />
+<meta name="rights" content="© Copyright IBM Corporation 2020" />
+<meta name="referrer" content="no-referrer-when-downgrade" />
+<meta name="twitter:image" content="https://1.cms.s81c.com/sites/default/files/styles/ibm_cloud_wide_background/public/2020-07-14/Learn%20Leadspace%205.jpg?itok=k_sAaGKL" />
+<meta property="og:image" content="https://1.cms.s81c.com/sites/default/files/styles/ibm_cloud_wide_background/public/2020-07-14/Learn%20Leadspace%205.jpg?itok=k_sAaGKL" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="600" />
+<script>cpp = {"path":"\/cloud\/ajax\/product\/{product}"}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script type="application/ld+json">{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "WebPage",
+            "breadcrumb": {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "Cloud",
+                        "item": "https://www.ibm.com/cloud"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "Cloud Learn",
+                        "item": "https://www.ibm.com/cloud/learn"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 3,
+                        "name": "What is Machine Learning?",
+                        "item": "https://www.ibm.com/cloud/learn/machine-learning"
+                    }
+                ]
+            }
+        }
+    ]
+}</script>
+<script type="application/ld+json">{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "Article",
+            "headline": "Machine Learning",
+            "image": {
+                "@type": "ImageObject",
+                "url": "//1.cms.s81c.com/sites/default/files/styles/ibm_cloud_wide_background/public/2020-07-14/Learn%20Leadspace%205.jpg?itok=k_sAaGKL"
+            },
+            "datePublished": "2020-07-15T20:08:53",
+            "dateModified": "2020-07-15T11:32:44-0500"
+        }
+    ]
+}</script>
+<link rel="alternate" hreflang="en-us" href="https://www.ibm.com/cloud/learn/machine-learning" />
+<link rel="revision" href="https://www.ibm.com/cloud/learn/machine-learning" />
+
+    <title>What is Machine Learning?  | IBM</title>
+    <link rel='dns-prefetch' href='//1.www.s81c.com' />
+<link rel='preconnect' href='//1.www.s81c.com' />
+    <link href="//1.www.s81c.com/common/v18/css/www.css" rel="preload" as="style"  />
+    <link rel="stylesheet" href="//1.www.s81c.com/common/v18/css/www.css" media="all" />
+<link href="//1.www.s81c.com/common/v18/css/grid-fluid.css" rel="preload" as="style"  />
+<link rel="stylesheet" href="//1.www.s81c.com/common/v18/css/grid-fluid.css" media="all" />
+<link href="//1.www.s81c.com/common/v18/css/tables.css" rel="preload" as="style"  />
+<link rel="stylesheet" href="//1.www.s81c.com/common/v18/css/tables.css" media="all" />
+<link rel="preload" href="//1.www.s81c.com/common/fonts/plex/v1/ibmplexsans-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="//1.www.s81c.com/common/fonts/plex/v1/ibmplexsans-regularitalic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="//1.www.s81c.com/common/fonts/plex/v1/ibmplexsans-semibold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="//1.www.s81c.com/common/fonts/icons-ibm-v12.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="//1.www.s81c.com/common/fonts/plex/v1/ibmplexsans-light.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" media="all" href="//1.cms.s81c.com/sites/default/files/css/css_gOBGUfIjpc4pcv6LJwnndVGcJ8BXiSRfbfqHRluobAw.css" />
+<link rel="stylesheet" media="all" href="//1.cms.s81c.com/sites/default/files/css/css_FAqztIY5QmNRa0K143Ydq6AjHo63QcaZrmaUiR-5CWU.css" />
+<link rel="stylesheet" media="all" href="//1.www.s81c.com/common/v19a/css/www.css" />
+<link rel="stylesheet" media="all" href="//1.cms.s81c.com/sites/default/files/css/css_98mzrnH-G7knQOowBszW2laNSMZ9LBcgwdhdPC3fNPE.css" />
+
+<!--[if IE]>
+<link rel="stylesheet" media="all" href="//1.cms.s81c.com/sites/default/files/css/css_AWMk8LGZ9JkklLLJZZkQ1UNFMDhI6-aU-agLN0IayII.css" />
+<![endif]-->
+
+    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","scriptPath":null,"pathPrefix":"","currentPath":"node\/2558056","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"en-us"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"ajaxPageState":{"libraries":"core\/html5shiv,hc_fractal\/main_css,hc_fractal\/main_js,hc_personalization\/hc_personalization,ibm_ckeditor\/ibm_ckeditor_table_style,ibm_cloud\/cloud_mega_menu,ibm_cloud\/ibm_cloud,ibm_cloud\/ibm_cloud_nav_l1,ibm_cloud\/slick_slider,ibm_cloud\/v18-config,ibm_cloud\/www_v19a,ibm_tmgmt_companion\/ibm_tmgmt_companion_publisher,metadata\/focus_area,northstar\/grid-fluid,northstar\/hub,northstar\/shame,northstar\/stats,northstar\/tables,system\/base,table_of_contents\/table_of_contents.anchors,tactic_codes\/tactic_codes,views\/views.module,widget_instance\/widgets_initializer,widget_type\/widget_type.personalized-menu","theme":"ibm_cloud","theme_token":"piMaYOi0QPkyYCsqxg9lqRH6on_XMQR0D-Wl0qaE2rg"},"ajaxTrustedUrl":[],"ibm_tmgmt_companion_publisher":{"nid":"2558056","language":"en-us"},"ibm_cloud":{"is_default_language":true,"is_cloud":true,"config":{"masthead":{"type":"default"},"footer":{"type":"default"}},"more":"More"},"tableOfContents":[{"fieldName":"field-article-body","selector":"h2"}],"widget_instance":{"widgets":{"widget-instance--personalized-menu--58":{"instanceId":"widget-instance--personalized-menu--58","renderFunctionName":"renderPersonalizedMenu","language":"en","widgetJsSrc":"https:\/\/s3.us.cloud-object-storage.appdomain.cloud\/widget-registry\/personalized-menu\/v1\/js\/main.js","personalized":true}}},"hc_personalization":{"loginStatusCookieName":"com.ibm.cloud.iam.LoggedIn.prod"},"user":{"uid":0,"permissionsHash":"93bd7e0d2fff748574781770e6657295209fb041109becf127d30916192a7007"}}</script>
+<script src="//1.cms.s81c.com/sites/default/files/js/js_Srk53uzmQ9JCt_O47oZmPKgggWhA-cP3byrFiygwrdE.js"></script>
+<script src="//1.www.s81c.com/common/stats/ida_stats.js"></script>
+<script src="//1.www.s81c.com/common/v18/js/www.js" defer></script>
+<script src="//1.cms.s81c.com/themes/custom/ibm_cloud/js/v18-config.js?v=1.0.2" defer></script>
+<script src="//1.cms.s81c.com/themes/custom/ibm_cloud/js/mega_menu_nav.v4.js?v=4.3.0" defer></script>
+<script src="//1.www.s81c.com/common/v19a/js/www.js" defer></script>
+
+    <noscript>
+      <link rel="stylesheet" type="text/css" href="//1.cms.s81c.com/modules/contrib/hc_fractal/dist/css/no-js.css" />
+    </noscript>
+  </head>
+  <body id="ibm-com"  uuid="f4fa9efc-ddfc-4284-a783-31012d1b6ab8" class="path-node page-node-type-article ibm-type">
+    
+      <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas>
+    
+<div id="ibm-top" class="ibm-article-page">
+    <div class="region region-masthead">
+    
+<a href="#block-ibm-cloud-content" class="ibm-cloud-skip-to-content ibm-btn-pri ibm-btn-no-icon-link ibm-btn-systems-blue-6">Skip to content</a>
+
+<div id="ibm-cloud-masthead" class="ibm-cloud-sitenav ibm-sitenav-menu-container" role="banner" aria-label="IBM Cloud">
+
+  <nav role="navigation" class="ibm-cloud-sitenav-menu-container" aria-label="IBM Cloud menu">
+
+    <div id="ibm-cloud-home" class="ibm-cloud-sitenav-menu-name">
+      <a class="ibm-cloud-sitenav-home-link" href="/cloud">IBM <span class="ibm-plex-sans-semibold">Cloud</span></a>
+    </div>
+
+              
+              <ul class="ibm-cloud-sitenav-menu-list ibm-cloud-sitenav-main" role="menubar" aria-label="IBM Cloud main menu">
+                    <li class="ibm-cloud-sitenav-level-0">
+                  <a href="/cloud/products" role="menuitem" data-drupal-link-system-path="node/316306">Products</a>
+              </li>
+                <li class="ibm-cloud-sitenav-level-0">
+                  <a href="/cloud/solutions" role="menuitem" data-drupal-link-system-path="node/344961">Solutions</a>
+              </li>
+                <li class="ibm-cloud-sitenav-level-0">
+                  <a href="/cloud/pricing" role="menuitem" data-drupal-link-system-path="node/314006">Pricing</a>
+              </li>
+                <li class="ibm-cloud-sitenav-level-0">
+                  <a href="https://cloud.ibm.com/docs" role="menuitem">Docs</a>
+              </li>
+                <li class="ibm-cloud-sitenav-level-0">
+                  <a href="/cloud/partners" role="menuitem" data-drupal-link-system-path="node/312086">Partners</a>
+              </li>
+                <li class="ibm-cloud-sitenav-haschildlist ibm-cloud-sitenav-level-0">
+                  <button role="button" aria-expanded="false" aria-haspopup="true">Learn</button>
+                        <ul role="menu" class="ibm-cloud-sitenav-dropdown js-cloud-dropdown-hidden">
+                    <li class="ibm-cloud-sitenav-level-1">
+                  <a href="/cloud/get-started" role="menuitem" data-drupal-link-system-path="node/114191">Get started</a>
+              </li>
+                <li class="ibm-cloud-sitenav-level-1">
+                  <a href="https://www.ibm.com/cloud/architecture/" role="menuitem">Architecture center</a>
+              </li>
+                <li class="ibm-cloud-sitenav-level-1">
+                  <a href="/cloud/blog" role="menuitem" data-drupal-link-system-path="node/1706196">Blog</a>
+              </li>
+                <li class="ibm-cloud-sitenav-level-1">
+                  <a href="/cloud/learn" role="menuitem" data-drupal-link-system-path="node/245976">Cloud topics</a>
+              </li>
+        </ul>
+  
+              </li>
+                <li class="ibm-cloud-sitenav-level-0">
+                  <a href="/cloud/support" role="menuitem" data-drupal-link-system-path="node/313376">Support</a>
+              </li>
+        </ul>
+  
+
+
+    
+  </nav>
+
+  <div class="ibm-cloud-sitenav-supplemental">
+
+    <div id="ibm-cloud-search-module" class="ibm-cloud-sitenav-search" role="search" aria-labelledby="ibm-cloud-masthead">
+      <form id="ibm-search-form" class="ibm-cloud-sitenav-search-form" action="https://www.ibm.com/search/" method="get">
+        <label for="q">Search IBM</label>
+        <input type="text" maxlength="100" value="" placeholder="Search" name="q" id="q" aria-label="Search IBM"/>
+        <input type="hidden" value="18" name="v"/>
+        <input type="hidden" value="utf" name="en"/>
+                        <input type="submit" id="ibm-search" class="ibm-btn-search" value="Submit"/>
+      </form>
+    </div>
+
+                
+                <ul class="ibm-cloud-sitenav-menu-list ibm-cloud-sitenav-contact" role="menubar">
+                          <li class="ibm-cloud-sitenav-haschildlist ibm-cloud-sitenav-level-0" role="presentation">
+                  <button role="menuitem">Contact us</button>
+                          <ul role="menu" aria-label="" class="ibm-cloud-sitenav-dropdown js-cloud-dropdown-hidden">
+                          <li class="chat-link ibm-cloud-sitenav-level-1" role="presentation">
+                              <button data-ibm-contact=chat-link>Chat with sales</button>
+                        </li>
+                      <li class="phone-link ibm-cloud-sitenav-level-1" role="presentation">
+                              <button data-ibm-contact=phone-link>Call sales</button>
+                        </li>
+                      <li class="email-link ibm-cloud-sitenav-level-1" role="presentation">
+                              <button data-ibm-contact=email-link>Email sales</button>
+                        </li>
+                      <li class="scheduler-link ibm-cloud-sitenav-level-1" role="presentation">
+                              <button data-ibm-contact=scheduler-link>Book a consultation</button>
+                        </li>
+                      <li class="ibm-cloud-sitenav-level-1" role="presentation">
+                              <a href="https://cloud.ibm.com/unifiedsupport/supportcenter" role="menuitem">Technical support</a>
+                        </li>
+        </ul>
+  
+              </li>
+        </ul>
+  
+
+
+    
+  </div>
+
+  
+
+<div data-localecode="en-us" class="widget-instance--personalized widget-instance" id="widget-instance--personalized-menu--58">    <div class="field field--name-type field--type-entity-reference field--label-hidden field__items">
+                <div class="field__item">
+        
+            </div>
+          </div>
+<div class="spinner">
+    <div class="double-bounce1"></div>
+    <div class="double-bounce2"></div>
+  </div>
+</div>
+
+
+</div>
+
+  </div>
+
+  <div id="ibm-content-wrapper">
+      <header  role="banner" aria-labelledby="ibm-pagetitle-h1">
+    <div class="views-element-container" id="block-ibm-cloud-views-block-lead-space-content-block-1">
+  
+    
+      <div><div class="js-view-dom-id-ba836fea044875aa81f10d2887beb2ab012e246586b30f3d3bcd5e5fa5d5b2cb">
+  
+  
+  
+
+  
+  
+  
+
+      <div></div>
+
+    
+
+  
+  
+
+  
+  
+</div>
+</div>
+
+  </div>
+<div class="views-element-container" id="block-ibm-cloud-views-block-navigational-tabs-page-build-nav-tabs">
+  
+    
+      <div><div class="js-view-dom-id-8ee31f951d4a52dbc8677fdd8f614d73e34b9d83e42080ab89b8b7172fe6c42e">
+  
+  
+  
+
+  
+  
+  
+
+      <div class="views-row"></div>
+
+    
+
+  
+  
+
+  
+  
+</div>
+</div>
+
+  </div>
+    
+
+  </header>
+
+
+
+    <main role="main" aria-label="Machine Learning">
+      <div id="ibm-pcon">
+        <div id="ibm-content">
+          <div id="ibm-content-body-alt">
+            <div class="ibm-padding-top-0">
+                <div class="region region-help">
+    <div data-drupal-messages-fallback class="hidden"></div>
+
+  </div>
+
+                <div class="region region-content">
+    <div id="block-ibm-cloud-content">
+  
+    
+      
+
+<article class="cloud-article ibm-cloud-learn-hub" id="article-2558056">
+
+  <div class="ibm-cloud-blog-hero">
+    <div class="ibm-grid-container ibm-cloud-u--seamless">
+      <div class="ibm-grid-col-sm-4-4 ibm-grid-col-md-8-8 ibm-grid-col-lg-16-16 ibm-grid-col-seamless ibm-cloud-blog-hero__bg" style="background-image:url('//1.cms.s81c.com/sites/default/files/2020-07-14/Learn%20Leadspace%205.jpg')"></div>
+
+      <div class="ibm-grid-col-md-4-0 ibm-grid-col-md-8-0 ibm-grid-col-lg-16-2"></div>
+
+      <div class="ibm-grid-col-sm-4-4 ibm-grid-col-md-8-4 ibm-grid-col-lg-16-6 ibm-grid-col-xlg-16-7 ibm-cloud-blog-hero__content">
+        <div class="ibm-cloud-blog-hero__headline">
+
+          <nav role="navigation" aria-label="Breadcrumb">
+            <ul id="ibm-navigation-trail" class="ibm-textcolor-white-core">
+              <li itemscope="" itemtype="//data-vocabulary.org/Breadcrumb">
+                <a href="/cloud/learn" itemprop="url">
+                  <span itemprop="title" class="ibm-textcolor-white-core">IBM Cloud Learn Hub</span>
+                </a>
+              </li>
+              <li itemscope="" itemtype="//data-vocabulary.org/Breadcrumb">
+                <a href="/cloud/learn/machine-learning" itemprop="url">
+                  <span itemprop="title" class="ibm-textcolor-white-core">    <span > Machine Learning</span>
+</span>
+                </a>
+              </li>
+            </ul>
+          </nav>
+
+          <h1 class="ibm-type-i ibm-type-semibold ibm-textcolor-white-core">
+                <span > Machine Learning</span>
+
+          </h1>
+
+                      <div class="ibm-mb-8 ibm-cloud-blog-hero__topics">
+                              <a class="ibm-type-a ibm-mb-1" href="/cloud/learn/artificial-intelligence">Artificial intelligence</a>
+                              <a class="ibm-type-a ibm-mb-1" href="/cloud/learn/data-science">Data science</a>
+                          </div>
+                  </div>
+
+        <div class="ibm-cloud-blog-hero__date">
+                      <p class="ibm-type-b ibm-textcolor-white-core ibm-mb-0">            <time datetime="2020-07-15T20:08:53Z">15 July  2020</time>
+
+      </p>
+                                <p class="ibm-type-b ibm-textcolor-white-core ibm-mb-0">
+              <span>By:</span>
+                              <span>IBM Cloud Education</span>
+                          </p>
+                  </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ibm-grid-container ibm-cloud-blog-content ibm-cloud-u--seamless">
+    <div class="ibm-grid-col-sm-4-4 ibm-grid-col-lg-16-2"><p class="ibm-icononly ibm-cloud-social-share">
+    <a href="https://twitter.com/intent/tweet?original_referer=https://www.ibm.com/cloud/learn/machine-learning&amp;text=Machine Learning&amp;hashtags=&amp;url=https://www.ibm.com/cloud/learn/machine-learning" target="_blank" title="Share this page on Twitter" class="ibm-twitter-encircled-link ibm-mb-3">Share this page on Twitter</a>
+    <a class="ibm-facebook-encircled-link ibm-mb-3" href="http://www.facebook.com/sharer.php?u=https://www.ibm.com/cloud/learn/machine-learning&amp;t=Machine Learning" target="_blank" title="Share this page on Facebook">Share this page on Facebook</a>
+    <a class="ibm-linkedin-encircled-link ibm-mb-3" href="http://www.linkedin.com/shareArticle?mini=true&amp;url=https://www.ibm.com/cloud/learn/machine-learning&amp;title=Machine Learning&amp;source=IBM" target="_blank" title="Share this page on LinkedIn">Share this page on LinkedIn</a>
+    <a class="ibm-email-encircled-link ibm-mb-3" href="mailto:?subject=IBM:  Machine Learning&amp;body=%0D%0AYou might enjoy reading this article from IBM:  Machine Learning%0D%0A%0D%0Ahttps://www.ibm.com/cloud/learn/machine-learning" title="E-mail this page">E-mail this page</a>
+</p>
+</div>
+    <div class="ibm-grid-col-sm-4-4 ibm-grid-col-md-8-6 ibm-grid-col-lg-16-8">
+
+      
+              <div class="ibm-grid-col-sm-4-4 ibm-grid-col-md-8-8 ibm-grid-col-lg-16-16 ibm-grid-col-seamless ibm-cloud-u--overline">
+          <h2 class="ibm-type-e ibm-pt-2 ibm-mb-2">    <span>
+    Machine learning focuses on applications that learn from experience and improve their decision-making or predictive accuracy over time. 
+  </span>
+
+</h2>
+        </div>
+      
+              <div class="ibm-cloud-table-of-contents ibm-mb-4">
+          <div class="anchor-list" id="block-tocforcontentarticlebody">
+  
+      <h2 class="ibm-type-d ibm-mb-2 ibm-pb-0">Table of Contents</h2>
+    
+      <ul class="ibm-plain-list"><li><a href="#toc-what-is-ma-qhM6PX35" class="toc-link toc-link-invalid-id">What is machine learning?</a></li><li><a href="#toc-how-machin-NoVMSZI_" class="toc-link toc-link-invalid-id">How machine learning works</a></li><li><a href="#toc-machine-le-K7VszOk6" class="toc-link toc-link-invalid-id">Machine learning methods</a></li><li><a href="#toc-reinforcem-oVSqcdnf" class="toc-link toc-link-invalid-id">Reinforcement machine learning</a></li><li><a href="#toc-deep-learn-nOh7s5Rf" class="toc-link toc-link-invalid-id">Deep learning</a></li><li><a href="#toc-real-world-Lyja9GSr" class="toc-link toc-link-invalid-id">Real-world machine learning use cases</a></li><li><a href="#toc-machine-le-sfx2ltbb" class="toc-link toc-link-invalid-id">Machine learning and IBM Cloud</a></li></ul>
+  </div>
+
+        </div>
+      
+              <div class="ibm-cloud-blog-body ibm-mb-9">
+          <h2 class="ibm-h2">What is machine learning?</h2>
+
+<p>Machine learning is a branch of <a data-entity-substitution="canonical" data-entity-type="node" data-entity-uuid="aae152e0-4a7b-4220-bd2c-7399d3a25a72" href="/cloud/learn/what-is-artificial-intelligence" target="_blank" title="artificial-intelligence">artificial intelligence (AI)</a> focused on building applications that learn from data and improve their accuracy over time without being programmed to do so. </p>
+
+<p>In data science, an algorithm is a sequence of statistical processing steps. In machine learning, algorithms are 'trained' to find patterns and features in massive amounts of data in order to make decisions and predictions based on new data. The better the algorithm, the more accurate the decisions and predictions will become as it processes more data.</p>
+
+<p>Today, examples of machine learning are all around us. Digital assistants search the web and play music in response to our voice commands. Websites recommend products and movies and songs based on what we bought, watched, or listened to before. Robots vacuum our floors while we do . . . something better with our time. Spam detectors stop unwanted emails from reaching our inboxes. Medical image analysis systems help doctors spot tumors they might have missed. And the first self-driving cars are hitting the road.</p>
+
+<p>We can expect more. As big data keeps getting bigger, as computing becomes more powerful and affordable, and as data scientists keep developing more capable algorithms, machine learning will drive greater and greater efficiency in our personal and work lives. </p>
+
+<h2 class="ibm-h2">How machine learning works</h2>
+
+<p>There are four basic steps for building a machine learning application (or model). These are typically performed by data scientists working closely with the business professionals for whom the model is being developed.</p>
+
+<h3 class="ibm-h3">Step 1: Select and prepare a training data set</h3>
+
+<p>Training data is a data set representative of the data the machine learning model will ingest to solve the problem it’s designed to solve. In some cases, the training data is <em>labeled data</em>—‘tagged’ to call out features and classifications the model will need to identify. Other data is <em>unlabeled</em>, and the model will need to extract those features and assign classifications on its own.</p>
+
+<p>In either case, the training data needs to be properly prepared—randomized, de-duped, and checked for imbalances or biases that could impact the training. It should also be divided into two subsets: the <em>training subset</em>, which will be used to train the application, and the <em>evaluation subset</em>, used to test and refine it.</p>
+
+<h3 class="ibm-h3">Step 2: Choose an algorithm to run on the training data set</h3>
+
+<p>Again, an algorithm is a set of statistical processing steps. The type of algorithm depends on the type (labeled or unlabeled) and amount of data in the training data set and on the type of problem to be solved.</p>
+
+<p>Common types of machine learning algorithms for use with labeled data include the following:</p>
+
+<ul><li><strong>Regression algorithms:</strong> Linear and logistic regression are examples of regression algorithms used to understand relationships in data. Linear regression is used to predict the value of a dependent variable based on the value of an independent variable. Logistic regression can be used when the dependent variable is binary in nature: A or B. For example, a linear regression algorithm could be trained to predict a salesperson’s annual sales (the dependent variable) based on its relationship to the salesperson’s education or years of experience (the independent variables.) Another type of regression algorithm called a support vector machine is useful when dependent variables are more difficult to classify.</li>
+	<li><strong>Decision trees:</strong> <a href="https://www.ibm.com/support/knowledgecenter/SS3PWM_1.0.0/wsj/wmls/overview.html/support/knowledgecenter/en/SS3RA7_15.0.0/com.ibm.spss.modeler.help/nodes_treebuilding.htm" target="_blank">Decision trees</a> use classified data to make recommendations based on a set of decision rules. For example, a decision tree that recommends betting on a particular horse to win, place, or show could use data about the horse (e.g., age, winning percentage, pedigree) and apply rules to those factors to recommend an action or decision.</li>
+	<li><strong>Instance-based algorithms:</strong> A good example of an instance-based algorithm is <a href="https://www.ibm.com/support/knowledgecenter/SS3PWM_1.0.0/wsj/wmls/overview.html/support/knowledgecenter/en/SS6NHC/com.ibm.swg.im.dashdb.analytics.doc/doc/r_knn_background.html" target="_blank">K-Nearest Neighbor or k-nn</a>. It uses classification to estimate how likely a data point is to be a member of one group or another based on its proximity to other data points.</li>
+</ul><p>Algorithms for use with unlabeled data include the following:</p>
+
+<ul><li><strong>Clustering algorithms:</strong> Think of clusters as groups. Clustering focuses on identifying groups of similar records and labeling the records according to the group to which they belong. This is done without prior knowledge about the groups and their characteristics. <a href="https://www.ibm.com/support/knowledgecenter/SS3PWM_1.0.0/wsj/wmls/overview.html/support/knowledgecenter/en/SS3RA7_15.0.0/com.ibm.spss.modeler.help/nodes_clusteringmodels.htm" target="_blank">Types of clustering</a> algorithms include the K-means, TwoStep, and Kohonen clustering.</li>
+	<li><strong>Association algorithms: </strong>Association algorithms find patterns and relationships in data and identify frequent ‘if-then’ relationships called <em>association rules</em>. These are similar to the rules used in data mining.</li>
+	<li><strong>Neural networks: </strong>A neural network is an algorithm that defines a layered network of calculations featuring an input layer, where data is ingested; at least one hidden layer, where calculations are performed make different conclusions about input; and an output layer. where each conclusion is assigned a probability. A deep neural network defines a network with multiple hidden layers, each of which successively refines the results of the previous layer. (For more, see the “Deep learning” section below.)</li>
+</ul><h3 class="ibm-h3">Step 3: Training the algorithm to create the model</h3>
+
+<p>Training the algorithm is an iterative process–it involves running variables through the algorithm, comparing the output with the results it should have produced, adjusting weights and biases within the algorithm that might yield a more accurate result, and running the variables again until the algorithm returns the correct result most of the time. The resulting trained, accurate algorithm is the machine learning model—an important distinction to note, because 'algorithm' and 'model' are incorrectly used interchangeably, even by machine learning mavens.</p>
+
+<h3 class="ibm-h3">Step 4: Using and improving the model </h3>
+
+<p>The final step is to use the model with new data and, in the best case, for it to improve in accuracy and effectiveness over time. Where the new data comes from will depend on the problem being solved. For example, a machine learning model designed to identify spam will ingest email messages, whereas a machine learning model that drives a robot vacuum cleaner will ingest data resulting from real-world interaction with moved furniture or new objects in the room.</p>
+
+<h2 class="ibm-h2">Machine learning methods</h2>
+
+<p>Machine learning methods (also called machine learning styles) fall into three primary categories.</p>
+
+<h3 class="ibm-h3">Supervised machine learning            </h3>
+
+<p>Supervised machine learning trains itself on a labeled data set. That is, the data is labeled with information that the machine learning model is being built to determine and that may even be classified in ways the model is supposed to classify data. For example, a computer vision model designed to identify purebred German Shepherd dogs might be trained on a data set of various labeled dog images.</p>
+
+<p>Supervised machine learning requires less training data than other machine learning methods and makes training easier because the results of the model can be compared to actual labeled results. But, properly labeled data is expensive to prepare, and there's the danger of overfitting, or creating a model so closely tied and biased to the training data that it doesn't handle variations in new data accurately.</p>
+
+<p><a href="https://developer.ibm.com/articles/cc-supervised-learning-models/" target="_blank">Learn more about supervised learning.</a>   </p>
+
+<h3 class="ibm-h3">Unsupervised machine learning</h3>
+
+<p>Unsupervised machine learning ingests unlabeled data—lots and lots of it—and uses algorithms to extract meaningful features needed to label, sort, and classify the data in real-time, without human intervention. Unsupervised learning is less about automating decisions and predictions, and more about identifying patterns and relationships in data that humans would miss. Take spam detection, for example—people generate more email than a team of data scientists could ever hope to label or classify in their lifetimes. An unsupervised learning algorithm can analyze huge volumes of emails and uncover the features and patterns that indicate spam (and keep getting better at flagging spam over time).</p>
+
+<p><a href="https://developer.ibm.com/articles/cc-unsupervised-learning-data-classification/" target="_blank">Learn more about unsupervised learning.</a></p>
+
+<h3 class="ibm-h3">Semi-supervised learning </h3>
+
+<p>Semi-supervised learning offers a happy medium between supervised and unsupervised learning. During training, it uses a smaller labeled data set to guide classification and feature extraction from a larger, unlabeled data set. Semi-supervised learning can solve the problem of having not enough labeled data (or not being able to afford to label enough data) to train a supervised learning algorithm. </p>
+
+<h2 class="ibm-h2">Reinforcement machine learning</h2>
+
+<p>Reinforcement machine learning is a behavioral machine learning model that is similar to supervised learning, but the algorithm isn’t trained using sample data. This model learns as it goes by using trial and error. A sequence of successful outcomes will be reinforced to develop the best recommendation or policy for a given problem.</p>
+
+<p>The IBM Watson® system that won the <em>Jeopardy!</em> challenge in 2011 makes a good example. The system <a href="https://developer.ibm.com/articles/cc-reinforcement-learning-train-software-agent/" target="_blank">used reinforcement learning</a> to decide whether to attempt an answer (or question, as it were), which square to select on the board, and how much to wager—especially on daily doubles.</p>
+
+<p><a href="https://developer.ibm.com/articles/cc-models-machine-learning/#reinforcement-learning" target="_blank">Learn more about reinforcement learning.</a>    </p>
+
+<h2 class="ibm-h2">Deep learning</h2>
+
+<p>Deep learning is a subset of machine learning (all deep learning is machine learning, but not all machine learning is deep learning). Deep learning algorithms define an artificial neural network that is designed to learn the way the human brain learns. Deep learning models require large amounts of data that pass through multiple layers of calculations, applying weights and biases in each successive layer to continually adjust and improve the outcomes.</p>
+
+<p>Deep learning models are typically unsupervised or semi-supervised. Reinforcement learning models can also be deep learning models. Certain types of deep learning models—including convolutional neural networks (CNNs) and recurrent neural networks (RNNs)—are driving progress in areas such as computer vision, <a data-entity-substitution="canonical" data-entity-type="node" data-entity-uuid="49e26439-4a58-4209-96da-6f025d32de12" href="/cloud/learn/natural-language-processing" target="_blank" title="Natural-Language-Processing">natural language processing</a> (including speech recognition), and self-driving cars. </p>
+
+<p>See the blog post “<a data-entity-substitution="canonical" data-entity-type="node" data-entity-uuid="58e952c4-ee08-4b21-9a51-38b0484bfe38" href="/cloud/blog/ai-vs-machine-learning-vs-deep-learning-vs-neural-networks" target="_blank" title="AI-vs-Machine-Learning-vs-Deep-Learning-vs-Neural-Networks-What’s-the-Difference?">AI vs. Machine Learning vs. Deep Learning vs. Neural Networks: What’s the Difference?</a>” for a closer look at how the different concepts relate.</p>
+
+<p><a data-entity-substitution="canonical" data-entity-type="node" data-entity-uuid="b0df3827-2dbd-42f8-91bf-90e26d8309cb" href="/cloud/learn/deep-learning" target="_blank" title="Deep-Learning">Learn more about deep learning.</a>                                                               </p>
+
+<h2 class="ibm-h2">Real-world machine learning use cases</h2>
+
+<p>As noted at the outset, machine learning is everywhere. Here are just a few examples of machine learning you might encounter every day:</p>
+
+<ul><li><strong>Digital assistants:</strong> Apple Siri, Amazon Alexa, Google Assistant, and other digital assistants are powered by natural language processing (NLP), a machine learning application that enables computers to process text and voice data and 'understand' human language the way people do. Natural language processing also drives voice-driven applications like GPS and speech recognition (speech-to-text) software.</li>
+	<li><strong>Recommendations:</strong> Deep learning models drive 'people also liked' and 'just for you' recommendations offered by Amazon, Netflix, Spotify, and other retail, entertainment, travel, job search, and news services.</li>
+	<li><strong>Contextual online advertising: </strong>Machine learning and deep learning models can evaluate the content of a web page—not only the topic, but nuances like the author's opinion or attitude—and serve up advertisements tailored to the visitor's interests.</li>
+	<li><strong>Chatbots: </strong><a data-entity-substitution="canonical" data-entity-type="node" data-entity-uuid="a7593387-4149-4687-8adf-afa351e714dd" href="/cloud/learn/chatbots-explained" target="_blank" title="Chatbots">Chatbots</a> can use a combination of pattern recognition, natural language processing, and deep neural networks to interpret input text and provide suitable responses.</li>
+	<li><strong>Fraud detection: </strong>Machine learning regression and classification models have replaced rules-based fraud detection systems, which have a high number of false positives when flagging stolen credit card use and are rarely successful at detecting criminal use of stolen or compromised financial data.</li>
+	<li><strong>Cybersecurity:</strong> Machine learning can extract intelligence from incident reports, alerts, blog posts, and more to identify potential threats, advise security analysts, and accelerate response.</li>
+	<li><strong>Medical image analysis: </strong>The types and volume of digital medical imaging data have exploded, leading to more available information for supporting diagnoses but also more opportunity for human error in reading the data. Convolutional neural networks (CNNs), recurrent neural networks (RNNs), and other deep learning models have proven increasingly successful at extracting features and information from medical images to help support accurate diagnoses.</li>
+	<li><strong>Self-driving cars: </strong>Self-driving cars require a machine learning tour de force—they must continuously identify objects in the environment around the car, predict how they will change or move, and guide the car around the objects as well as toward the driver's destination. Virtually every form of machine learning and deep learning algorithm mentioned above plays some role in enabling a self-driving automobile.</li>
+</ul><h2 class="ibm-h2">Machine learning and IBM Cloud</h2>
+
+<p><a data-entity-substitution="canonical" data-entity-type="node" data-entity-uuid="dc20c6a1-66d8-4127-9119-bed9b5857758" href="/cloud/machine-learning" target="_blank" title="machine-learning">IBM Watson Machine Learning</a> supports the machine learning lifecycle end to end. It is available in a range of offerings that let you build machine learning models wherever your data lives and deploy them anywhere in your hybrid multicloud environment. </p>
+
+<p>IBM Watson Machine Learning on <a data-entity-substitution="canonical" data-entity-type="node" data-entity-uuid="f0e3ad07-ee0b-4510-bf52-90367385d432" href="/products/cloud-pak-for-data" target="_blank" title="cloud-pak-for-data">IBM Cloud Pak for Data</a> helps enterprise data science and AI teams speed AI development and deployment anywhere, on a <a data-entity-substitution="canonical" data-entity-type="node" data-entity-uuid="1fbdd7e8-edff-412e-ad79-86902aa126dd" href="/cloud/learn/cloud-native" target="_blank" title="cloud-native">cloud native</a> data and AI platform. IBM Watson Machine Learning Cloud, a managed service in the IBM Cloud environment, is the fastest way to move models from experimentation on the desktop to deployment for production workloads. For smaller teams looking to scale machine learning deployments, <a href="https://www.ibm.com/support/knowledgecenter/SS3PWM_1.0.0/wsj/wmls/overview.html" target="_blank">IBM Watson Machine Learning Server</a> offers simple installation on any private or public cloud.</p>
+
+<p>To get started, sign up for an IBMid and <a href="https://cloud.ibm.com/registration" target="_blank">create your IBM Cloud account</a>.</p>
+        </div>
+          </div>
+    <div class="ibm-grid-col-sm-4-4 ibm-grid-col-lg-16-3 ibm-grid-offset-lg-16-2">
+      <div class="ibm-grid-container">
+                <div class="ibm-grid-col-md-8-4 ibm-grid-col-lg-16-16 ibm-mb-9">
+                      <div id="block-ibmcloudlearnarticlefollow" class="ibm-cloud-learn-hub-cta ibm-grid-container ibm-cloud-u--overline ibm-mb-7">
+  <div class="ibm-grid-col-sm-4-4 ibm-pt-2">
+    
+          <h2 class="ibm-type-d ibm-mb-2">Follow IBM Cloud</h2>
+        
+          <div class="content ibm-grid-container">
+        <p class="ibm-type-c ibm-textcolor-gray-80 ibm-mb-2 ibm-grid-col-sm-4-3 ibm-grid-col-md-8-4 ibm-grid-col-lg-16-12">IBM Cloud News connects you to insight and information you can put to work right away—straight from the minds of IBM Cloud experts, IBM customers, and business and IT leaders.</p>
+<a href="https://www.ibm.com/account/reg/signup?formid=urx-37205" class="ibm-grid-col-md-8-5">Email subscribe</a><a href="/cloud/learn/rss" class="ibm-grid-col-md-8-3">RSS</a>
+      </div>
+      </div>
+</div>
+<div id="block-cloudlearnfilterbytopic">
+  <div class="ibm-cloud-nav-list ibm-mb-6" role="navigation" aria-label="Secondary">
+    <div class="ibm-cloud-nav-list__title">
+      <a class="ibm-type-c ibm-type-c--tight ibm-mb-0" href="/cloud/learn/all">
+        All topics      </a>
+      <button class="ibm-chevron-down-link ibm-cloud-nav-list__button" aria-label="Reveal subnavigation"><span aria-hidden="true"></span></button>
+    </div>
+    <div class="ibm-pb-1 ibm-cloud-nav-list__content" aria-labelledby="page-sub-nav">
+              <h2 class="ibm-type-d ibm-mb-0 ibm-pt-2">Filter by topic</h2>
+                    <div>
+          <ul class="ibm-plain-list"><li><a href="/cloud/learn/all" class="ibm-type-c ibm-type-c--tight" hreflang="en-us">All topics</a></li><li><a href="/cloud/learn/analytics" class="ibm-type-c ibm-type-c--tight" hreflang="en-us">Analytics</a></li><li><a href="/cloud/learn/artificial-intelligence" class="ibm-type-c ibm-type-c--tight" hreflang="en-us">Artificial intelligence</a></li><li><a href="/cloud/learn/cloud" class="ibm-type-c ibm-type-c--tight" hreflang="en-us">Cloud</a></li><li><a href="/cloud/learn/compute" class="ibm-type-c ibm-type-c--tight" hreflang="en-us">Compute</a></li><li><a href="/cloud/learn/data-science" class="ibm-type-c ibm-type-c--tight" hreflang="en-us">Data science</a></li><li><a href="/cloud/learn/database" class="ibm-type-c ibm-type-c--tight" hreflang="en-us">Database</a></li><li><a href="/cloud/learn/devops" class="ibm-type-c ibm-type-c--tight" hreflang="en-us">DevOps</a></li><li><a href="/cloud/learn/disaster-recovery" class="ibm-type-c ibm-type-c--tight" hreflang="en-us">Disaster recovery</a></li><li><a href="/cloud/learn/hosting" class="ibm-type-c ibm-type-c--tight" hreflang="en-us">Hosting</a></li><li><a href="/cloud/learn/integration" class="ibm-type-c ibm-type-c--tight" hreflang="en-us">Integration</a></li><li><a href="/cloud/learn/management" class="ibm-type-c ibm-type-c--tight" hreflang="en-us">Management</a></li><li><a href="/cloud/learn/migration" class="ibm-type-c ibm-type-c--tight" hreflang="en-us">Migration</a></li><li><a href="/cloud/learn/mobile" class="ibm-type-c ibm-type-c--tight" hreflang="en-us">Mobile</a></li><li><a href="/cloud/learn/networking" class="ibm-type-c ibm-type-c--tight" hreflang="en-us">Networking</a></li><li><a href="/cloud/learn/open-source" class="ibm-type-c ibm-type-c--tight" hreflang="en-us">Open source</a></li><li><a href="/cloud/learn/security" class="ibm-type-c ibm-type-c--tight" hreflang="en-us">Security</a></li><li><a href="/cloud/learn/storage" class="ibm-type-c ibm-type-c--tight" hreflang="en-us">Storage</a></li></ul>
+        </div>
+          </div>
+  </div>
+</div>
+
+                            </div>
+              </div>
+    </div>
+  </div>
+
+      <div class="views-element-container">
+
+
+
+
+<div class="views views__learn-hub-related-articles js-view-dom-id-b5308eb09f0cbc523c3de6efb12084560f17a079d41e4b07081fe554f1685152 ibm-background-cool-gray-10 ibm-pt-4 ibm-pb-4">
+  <div class="ibm-grid-container ibm-cloud-u--seamless">
+    
+    
+    
+
+          <div class="ibm-grid-col-sm-4-4 ibm-grid-col-md-8-4 ibm-grid-col-lg-16-4">
+  <h2 class="ibm-type-d ibm-type-semibold ibm-mb-2 ibm-width-160">You May Also Be Interested In</h2>
+</div>
+    
+   <div class="ibm-grid-col-sm-4-4 ibm-grid-col-md-8-8 ibm-grid-col-lg-16-12">
+    
+    
+
+                    <div class="ibm-cloud-grid-blog-related" data-widget="setsameheight" data-always="true" data-items=".ibm-cloud-blog-card__heading">
+                  <div class="ibm-grid-col-sm-4-4 ibm-grid-col-md-8-4 ibm-grid-col-lg-16-5 ibm-cloud-grid-blog-related__item">
+<a href="/cloud/blog/fact-vs-fiction-business-users-can-easily-build-software-robots-using-rpa-tools" class="ibm-card ibm-blocklink ibm-card--noborder ibm-cloud-blog-card ibm-background-white-core ibm-mb-0 ibm-cloud-card--hover-border">
+      <figure class="ibm-card__image ibm-cloud-blog-card__image">
+
+              <img src="//1.cms.s81c.com/sites/default/files/styles/cloud_blog_listing_card/public/2020-08-27/austin-distel-mpN7xjKQ_Ns-unsplash%20%281%29.jpg?itok=48y7C4BU" alt="Three men talking in front of a computer" class="ibm-resize"/>
+      
+              <figcaption>
+          <p class="ibm-cloud-blog-card__category ibm-type-a ibm-mb-0">
+            Artificial intelligence
+          </p>
+        </figcaption>
+          </figure>
+  
+  <div class="ibm-card__content ibm-cloud-blog-card__content ibm-pb-6">
+    <div class="ibm-grid-col-sm-4-4 ibm-grid-col-md-8-8 ibm-grid-col-lg-16-14 ibm-grid-col-seamless">
+              <h3 class="ibm-type-e ibm-mb-0 ibm-cloud-blog-card__heading">
+          Fact vs. Fiction: Business Users Can Easily Build Software Robots Using RPA Tools
+        </h3>
+      
+               <p class="ibm-type-a ibm-textcolor-gray-50 ibm-mb-0">
+          <span>By:</span>
+                           <span>John Davies</span>
+                     </p>
+      
+      <p class="ibm-cloud-blog-card__publish-date ibm-type-a ibm-textcolor-gray-50 ibm-type-a ibm-mt-4 ibm-mb-0">
+        2 September  2020
+      </p>
+    </div>
+  </div>
+
+  <div class="ibm-card__bottom ibm-pt-0 ibm-cloud-blog-card__bottom">
+    <p class="ibm-pb-0 ibm-fright">
+      <svg viewBox="0 0 32 32" height="25" width="25">
+  <defs>
+    <style>.cls-1{fill:none;}</style>
+  </defs>
+  <title>icons</title>
+  <g id="Icon">
+    <polygon class="v19-arrow-svg-blue" points="17 6 15.59 7.41 23.17 15 2 15 2 17 23.17 17 15.59 24.59 17 26 27 16 17 6"></polygon>
+  </g>
+  <g id="Transparent_Rectangle" data-name="Transparent Rectangle">
+    <rect class="cls-1" width="32" height="32"></rect>
+  </g>
+</svg>    </p>
+  </div>
+
+</a>
+</div>
+    <div class="ibm-grid-col-sm-4-4 ibm-grid-col-md-8-4 ibm-grid-col-lg-16-5 ibm-cloud-grid-blog-related__item">
+<a href="/cloud/blog/get-started-with-extreme-automation-using-ai-driven-rpa-tools" class="ibm-card ibm-blocklink ibm-card--noborder ibm-cloud-blog-card ibm-background-white-core ibm-mb-0 ibm-cloud-card--hover-border">
+      <figure class="ibm-card__image ibm-cloud-blog-card__image">
+
+              <img src="//1.cms.s81c.com/sites/default/files/styles/cloud_blog_listing_card/public/2020-07-30/daniam-chou-UdAQIsrd0rM-unsplash.jpg?itok=HU-rMri2" alt="Colorful timelapse photo of city and vehicle traffic" class="ibm-resize"/>
+      
+              <figcaption>
+          <p class="ibm-cloud-blog-card__category ibm-type-a ibm-mb-0">
+            Artificial intelligence
+          </p>
+        </figcaption>
+          </figure>
+  
+  <div class="ibm-card__content ibm-cloud-blog-card__content ibm-pb-6">
+    <div class="ibm-grid-col-sm-4-4 ibm-grid-col-md-8-8 ibm-grid-col-lg-16-14 ibm-grid-col-seamless">
+              <h3 class="ibm-type-e ibm-mb-0 ibm-cloud-blog-card__heading">
+          How to Get Started with Extreme Automation Using AI-Driven RPA Tools 
+        </h3>
+      
+               <p class="ibm-type-a ibm-textcolor-gray-50 ibm-mb-0">
+          <span>By:</span>
+                           <span>Michael Lim</span>
+                     </p>
+      
+      <p class="ibm-cloud-blog-card__publish-date ibm-type-a ibm-textcolor-gray-50 ibm-type-a ibm-mt-4 ibm-mb-0">
+        6 August  2020
+      </p>
+    </div>
+  </div>
+
+  <div class="ibm-card__bottom ibm-pt-0 ibm-cloud-blog-card__bottom">
+    <p class="ibm-pb-0 ibm-fright">
+      <svg viewBox="0 0 32 32" height="25" width="25">
+  <defs>
+    <style>.cls-1{fill:none;}</style>
+  </defs>
+  <title>icons</title>
+  <g id="Icon">
+    <polygon class="v19-arrow-svg-blue" points="17 6 15.59 7.41 23.17 15 2 15 2 17 23.17 17 15.59 24.59 17 26 27 16 17 6"></polygon>
+  </g>
+  <g id="Transparent_Rectangle" data-name="Transparent Rectangle">
+    <rect class="cls-1" width="32" height="32"></rect>
+  </g>
+</svg>    </p>
+  </div>
+
+</a>
+</div>
+    <div class="ibm-grid-col-sm-4-4 ibm-grid-col-md-8-4 ibm-grid-col-lg-16-5 ibm-cloud-grid-blog-related__item">
+<a href="/cloud/blog/pooling-surgical-knowledge-in-the-ibm-cloud" class="ibm-card ibm-blocklink ibm-card--noborder ibm-cloud-blog-card ibm-background-white-core ibm-mb-0 ibm-cloud-card--hover-border">
+      <figure class="ibm-card__image ibm-cloud-blog-card__image">
+
+              <img src="//1.cms.s81c.com/sites/default/files/styles/cloud_blog_listing_card/public/2020-07-27/national-cancer-institute-701-FJcjLAQ-unsplash.jpg?itok=9PSe6JUP" alt="A circle of surgeons looking down with a light overhead" class="ibm-resize"/>
+      
+              <figcaption>
+          <p class="ibm-cloud-blog-card__category ibm-type-a ibm-mb-0">
+            Artificial intelligence
+          </p>
+        </figcaption>
+          </figure>
+  
+  <div class="ibm-card__content ibm-cloud-blog-card__content ibm-pb-6">
+    <div class="ibm-grid-col-sm-4-4 ibm-grid-col-md-8-8 ibm-grid-col-lg-16-14 ibm-grid-col-seamless">
+              <h3 class="ibm-type-e ibm-mb-0 ibm-cloud-blog-card__heading">
+          Pooling Surgical Knowledge in the IBM Cloud
+        </h3>
+      
+               <p class="ibm-type-a ibm-textcolor-gray-50 ibm-mb-0">
+          <span>By:</span>
+                           <span>Phan Kiet Tran</span>
+                     </p>
+      
+      <p class="ibm-cloud-blog-card__publish-date ibm-type-a ibm-textcolor-gray-50 ibm-type-a ibm-mt-4 ibm-mb-0">
+        28 July  2020
+      </p>
+    </div>
+  </div>
+
+  <div class="ibm-card__bottom ibm-pt-0 ibm-cloud-blog-card__bottom">
+    <p class="ibm-pb-0 ibm-fright">
+      <svg viewBox="0 0 32 32" height="25" width="25">
+  <defs>
+    <style>.cls-1{fill:none;}</style>
+  </defs>
+  <title>icons</title>
+  <g id="Icon">
+    <polygon class="v19-arrow-svg-blue" points="17 6 15.59 7.41 23.17 15 2 15 2 17 23.17 17 15.59 24.59 17 26 27 16 17 6"></polygon>
+  </g>
+  <g id="Transparent_Rectangle" data-name="Transparent Rectangle">
+    <rect class="cls-1" width="32" height="32"></rect>
+  </g>
+</svg>    </p>
+  </div>
+
+</a>
+</div>
+
+          </div>
+          
+    
+    
+
+    
+    
+
+    
+    
+    </div>
+  </div>
+</div>
+</div>
+
+  
+</article>
+
+  </div>
+
+  </div>
+
+                <div class="region region-content-bottom">
+    <div id="block-keepupwithibmcloud">
+  
+    
+      
+
+
+<div class="ibm-band ibm-background-gray-100 ibm-cloud-blog-subscription">
+      <div class="ibm-grid-container ibm-cloud-u--seamless">
+      <div class="ibm-grid-col-sm-4-3 ibm-grid-col-md-8-3 ibm-grid-col-lg-16-4">
+                  <p class="ibm-type-c ibm-textcolor-white-core ibm-mb-0 ibm-pb-0">
+            Be the first to hear about news, product updates, and innovation from IBM Cloud
+          </p>
+              </div>
+
+      <div class="ibm-grid-col-sm-4-0 ibm-grid-col-md-8-1 ibm-grid-col-lg-16-8"></div>
+
+      <div class="ibm-grid-col-sm-4-3 ibm-grid-col-md-8-4 ibm-grid-col-lg-16-4">
+                  <div id="ibm-pcon">
+            <p class="ibm-ind-link ibm-mb-0 ibm-pb-0 ibm-background-gray-100">
+              <a href="https://www.ibm.com/account/reg/signup?formid=urx-37205" class="ibm-btn-pri ibm-forward-link">Get updates to your inbox.</a>
+            </p>
+          </div>
+              </div>
+    </div>
+  </div>
+
+  </div>
+
+  </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+    <footer role="contentinfo" aria-label="IBM">
+      <div class="region region-footer">
+    
+
+<div id="ibm-footer-module">
+    <section role="region" aria-label="Resources">
+
+            <div class="ibm-columns">
+                  <div class="ibm-footermenu-list ibm-col-4-1" aria-label="Discover">
+            <h3 class="ibm-bold">Discover</h3>
+            <ul class="ibm-plain-list">
+                              <li><a href="https://www.ibm.com/products?lnk=fdi">Products</a></li>
+                              <li><a href="https://www.redbooks.ibm.com/?lnk=fdi">Redbooks</a></li>
+                              <li><a href="https://www.ibm.com/services?lnk=fdi">Services</a></li>
+                              <li><a href="https://www.ibm.com/industries?lnk=fdi">Industries</a></li>
+                              <li><a href="https://research.ibm.com/?lnk=fdi">IBM Research</a></li>
+                              <li><a href="https://www.ibm.com/case-studies?lnk=fdi">Case studies</a></li>
+                              <li><a href="https://www.ibm.com/demos/?lnk=fdi">Demos</a></li>
+                              <li><a href="https://www.ibm.com/financing?ref=ibmfooter&amp;lnk=fdi">Financing</a></li>
+                          </ul>
+          </div>
+                  <div class="ibm-footermenu-list ibm-col-4-1" aria-label="Information for...">
+            <h3 class="ibm-bold">Information for...</h3>
+            <ul class="ibm-plain-list">
+                              <li><a href="https://developer.ibm.com/?lnk=fif">Developers</a></li>
+                              <li><a href="https://www.ibm.com/partnerworld/public?lnk=fif">Business Partners</a></li>
+                              <li><a href="https://www.ibm.com/industries/sled-contracts?lnk=fif">Federal and state contracts</a></li>
+                          </ul>
+          </div>
+                  <div class="ibm-footermenu-list ibm-col-4-1" aria-label="Connect with us">
+            <h3 class="ibm-bold">Connect with us</h3>
+            <ul class="ibm-plain-list">
+                              <li><a href="https://support.ibm.com?lnk=fcw">Support</a></li>
+                              <li><a href="https://www.ibm.com/partnerworld/public/find-partner-solution?lnk=fcw">Find a Business Partner</a></li>
+                          </ul>
+          </div>
+                  <div class="ibm-footermenu-list ibm-col-4-1" aria-label="About IBM">
+            <h3 class="ibm-bold">About IBM</h3>
+            <ul class="ibm-plain-list">
+                              <li><a href="https://www.ibm.com/employment/?lnk=fab">Careers</a></li>
+                              <li><a href="https://www.ibm.com/events?lnk=fab">Events</a></li>
+                              <li><a href="https://newsroom.ibm.com/?lnk=fab">Latest news</a></li>
+                              <li><a href="https://www.ibm.com/alliances?lnk=fab">Strategic partnerships</a></li>
+                              <li><a href="https://www.ibm.com/investor/?lnk=fab">Investor relations</a></li>
+                              <li><a href="https://www.ibm.com/employment/us/diverse/?lnk=fab">Diversity and inclusion</a></li>
+                              <li><a href="https://www.ibm.org/?lnk=fab">Corporate responsibility</a></li>
+                              <li><a href="https://www.ibm.com/trust?lnk=fab">Security, privacy and trust</a></li>
+                              <li><a href="https://www.ibm.com/ibm/us/en/?lnk=fab">About IBM</a></li>
+                          </ul>
+          </div>
+              </div>
+      
+        
+    </section>
+
+</div>
+
+
+<div id="ibm-footer">
+
+    <div class="ibm-columns">
+      <div class="ibm-col-1-1">
+                  <div class="ibm-footer-corporate-links">
+            <ul>
+                              <li>
+                  <a href="https://www.ibm.com/contact/us/en/?lnk=flg-cont-usen">Contact IBM</a>
+                </li>
+                              <li>
+                  <a href="https://www.ibm.com/privacy/us/en/?lnk=flg-priv-usen">Privacy</a>
+                </li>
+                              <li>
+                  <a href="https://www.ibm.com/us-en/legal?lnk=flg-tous-usen">Terms of use</a>
+                </li>
+                              <li>
+                  <a href="https://www.ibm.com/accessibility/us/en/?lnk=flg-acce-usen">Accessibility</a>
+                </li>
+                            <li id="ibm-truste-cp">
+                <a href="#" onclick="truste.eu.clickListener();return false;">Cookie preferences</a>
+              </li>
+            </ul>
+          </div>
+        
+                </div>
+    </div>
+
+</div>
+
+  </div>
+
+  </footer>
+  
+</div>
+
+
+  </div>
+
+    
+    <script src="//1.cms.s81c.com/sites/default/files/js/js_uyJRKwE4eP7z_UJWASZfJi_H5XKRCIcBtSoqm9XAFfo.js"></script>
+<script src="//1.cms.s81c.com/themes/custom/ibm_cloud/js/cloud-nav-l1.js?v=1.0.3" defer></script>
+<script src="//www.ibm.com/common/digitaladvisor/cm-app/latest/cm-app.min.js" defer></script>
+<script src="//1.cms.s81c.com/modules/contrib/hc_fractal/dist/js/interactions.js?v=1.1.9" defer></script>
+<script src="//1.www.s81c.com/common/v18/js/tables.js" defer></script>
+<script src="//1.www.s81c.com/common/js/tactic.js" defer></script>
+<script src="//1.www.s81c.com/common/js/tacticbindlinks.js" defer></script>
+<script src="//1.cms.s81c.com/sites/default/files/js/js_LgbQoLZd656vJxaSthJ6hyIlChfous-rF8bSDwE92Y0.js"></script>
+<script src="//1.cms.s81c.com/themes/custom/ibm_cloud/js/slick-slider.js?v=1.0.1" defer></script>
+<script src="//1.cms.s81c.com/sites/default/files/js/js_tETQHfG8P17AukZz1qVltS8mtFQqLQExmrT4bNUoO1k.js"></script>
+<script src="//s3.us.cloud-object-storage.appdomain.cloud/widget-registry/personalized-menu/v1/js/main.js"></script>
+
+      <script type="text/javascript" >var _cf = _cf || []; _cf.push(['_setFsp', true]);  _cf.push(['_setBm', true]);  _cf.push(['_setAu', '/assets/c15e3224ui227a894d7ede77cbe113']); </script><script type="text/javascript"  src="/assets/c15e3224ui227a894d7ede77cbe113"></script></body>
+</html>

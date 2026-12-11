@@ -1,0 +1,140 @@
+60
+100
+H
+2
+Confirm windows:
+Specials & CA: 17
+Target Combos: *16/**19
+V-Trigger: 16
+Notes: *MP > cr.HP, **MP > st.HP
+Cancel options: sp su vt1 vt2
+Combo and frametrap tool
+VT1
+Startup
+Active
+Recovery
+Hit
+5
+3
+10
+8
+Damage
+Stun
+Attack
+Block
+60
+130
+H
+2
+Confirm windows:
+Specials & CA: 17
+Target Combos: 19
+Cancel options: sp su
+Combo and frametrap tool
+Cannot hit crossup during V-Trigger 1
+5HP
+edit
+Stand HP
+5HP
+Normal
+V-Trigger 1
+Normal
+Startup
+Active
+Recovery
+Hit
+8
+3
+20
+3
+Damage
+Stun
+Attack
+Block
+90
+150
+H
+-1
+Crush Counter: Knockdown, KD Adv, +150 V-Gauge.
+Knockdown: 99 KD Adv, 35 Quick Rise Adv, 40 Back Rise Adv.
+Confirm windows:
+Specials & CA: 20
+Target Combos: 20
+V-Trigger: 22
+Cancel options: sp su vt1 vt2
+Crush Counters into a free juggle Knockdown state (see KDA data)
+Cannot hit cross-up (behind Ryu) while in V-Trigger 1 / 2 (don't ask me why)
+VT1
+Startup
+Active
+Recovery
+Hit
+8
+3
+20
+5
+Damage
+Stun
+Attack
+Block
+90
+180
+H
+-1
+Crush Counter: Spinning Knockdown, KD Adv, +150 V-Gauge.
+Confirm windows:
+Specials & CA: *20/**20
+Target Combos: 20
+Notes: *in VT only, **CA (no VT needed), ***HP > HK
+Cancel options: sp su
+Crush Counters into a free juggle Knockdown state (see KDA data)
+Special Cancelable during V-Trigger 1 / 2
+Cannot hit crossup during V-Trigger 1
+5LK
+edit
+Stand LK
+5LK
+Startup
+Active
+Recovery
+Hit
+4
+3
+11
+-1
+Damage
+Stun
+Attack
+Block
+30
+70
+H
+-2
+Cancel options: sp su vt1 vt2
+Fast startup and good range make this a great buffer tool (can have good conversions with EX meter or VT ready)
+Ryu is in throw range after block up close
+5MK
+edit
+Stand MK
+5MK
+Startup
+Active
+Recovery
+Hit
+8
+3
+16
+2
+Damage
+Stun
+Attack
+Block
+70
+100
+H
+-2
+Confirm windows:
+V-Trigger: 15
+Cancel options: vt1 vt2
+No hurtbox extension before active frames (good for poking)
+Hurtbox width reduced on his standing leg during frames 6-16 (helps with kicking over low hitting attacks)

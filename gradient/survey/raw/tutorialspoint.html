@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<!--[if IE 8]><html class="ie ie8"> <![endif]-->
+<!--[if IE 9]><html class="ie ie9"> <![endif]-->
+<!--[if gt IE 9]><!-->	<html> <!--<![endif]-->
+<head>
+<!-- Basic -->
+<meta charset="utf-8">
+<title>Critical Path Method</title>
+<meta name="description" content="Critical Path Method - Learn Project Management Concepts using simple and precise free downloadable tutorials. Prepare for PMI certification and become an efficient Project Manager." />
+<meta name="Keywords" content="Project, Management, Concepts, Conflict, Crisis, Motivation, RACI Chart." />
+<base href="https://www.tutorialspoint.com/" />
+<link rel="shortcut icon" href="/favicon.ico" type="image/x-icon" />
+<meta name="viewport" content="width=device-width,initial-scale=1.0,user-scalable=yes">
+<meta property="og:locale" content="en_US" />
+<meta property="og:type" content="website" />
+<meta property="fb:app_id" content="471319149685276" />
+<meta property="og:site_name" content="www.tutorialspoint.com" />
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="author" content="tutorialspoint.com">
+<script type="text/javascript" src="https://www.tutorialspoint.com/theme/js/script-min-v4.js?v=2"></script>
+<link rel="stylesheet" href="https://www.tutorialspoint.com/theme/css/style-min.css?v=3.1">
+<script>
+function openNav() {	
+  document.getElementById("mySidenav").style.width = "250px";
+  document.getElementById("right_obs").style.display = "block";
+}
+function closeNav() {
+  document.getElementById("mySidenav").style.width = "0";
+  document.getElementById("right_obs").style.display = "none";
+}
+function close_obs_sidenav(){
+  document.getElementById("mySidenav").style.width = "0";
+  document.getElementById("right_obs").style.display = "none";
+}
+</script>
+<!-- Head Libs -->
+<!--[if IE 8]>
+<link rel="stylesheet" type="text/css" href="/theme/css/ie8.css">
+<![endif]-->
+<style>
+select{ border:0 !important; outline: 1px inset black !important; outline-offset: -1px !important; }
+.btnsbmt{ background: #004157 !important;}
+ul.nav-list.primary>li a.videolink{    background: none; margin: 0px; padding: 0px; border: 1px solid #d6d6d6;}
+div.feature-box div.feature-box-icon, .col-md-3 .course-box, li.heading, div.footer-copyright { background: #004157 url(/images/pattern.png) repeat center center !important;}
+.sub-main-menu .sub-menuu div:hover, .sub-main-menu .viewall, header nav ul.nav-main li a:hover, button.btn-responsive-nav, header div.search button.btn-default { background: #004157 !important;}
+.submenu-item{ border-bottom: 2px solid #004157 !important; border-top: 2px solid #004157 !important }
+.ace_scroller{overflow: auto!important;}
+a.demo{font-family: "Open Sans",Arial,sans-serif; background:#004157; color:#fff; font-size:13px; padding:3px 10px; border:1px solid #d6d6d6; position:absolute; right:5px; margin:-6px 17px 0px 0px;}
+a.demo:hover{opacity:.8}
+</style>
+<script>
+$(document).ready(function() {
+  $('input[name="q"]').keydown(function(event){
+    if(event.keyCode == 13) {
+      event.preventDefault();
+      return false;
+    }
+  });
+});
+</script>
+</head>
+<body onload="prettyPrint()">
+<div class="wrapLoader">
+   <div class="imgLoader">
+      <img  src="/images/loading-cg.gif" alt="" width="70" height="70" />
+   </div>
+</div>
+<div id="right_obs" class="display-none" onclick="close_obs_sidenav()"></div>
+<header>
+   <div class="container">			
+      <h1 class="logo">
+      <a href="index.htm" title="tutorialspoint">
+      <img alt="tutorialspoint" src="/management_concepts/images/logo.png">
+      </a>
+      </h1>			
+      <ul class="tp-inline-block pull-right" id="tp-head-icons">
+        <li>
+           <div class="tp-second-nav tp-display-none tp-pointer" onclick="openNav()">
+              <i class="fa fa-th-large fa-lg"></i>
+           </div>
+        </li>
+     </ul>
+     <button class="btn btn-responsive-nav btn-inverse" data-toggle="collapse" data-target=".nav-main-collapse" id="pull" style="top: 24px!important"> <i class="icon icon-bars"></i> </button>
+      <nav>
+         <ul class="nav nav-pills nav-top">
+            <li><a href="/about/about_careers.htm" style="background: #fffb09; font-weight: bold;"><i class="icon icon-suitcase"></i> Jobs</a></li>
+            <li> <a target="_blank" href="/programming_examples/"><i class="fa fa-cubes"></i> &nbsp;Examples</a> </li>
+            <li> <a href="https://www.tutorialspoint.com/whiteboard.htm"><img src="theme/css/icons/image-editor.png" alt="Whiteboard" title="Whiteboard"> &nbsp;Whiteboard</a> </li>
+            <li> <a href="https://www.tutorialspoint.com/netmeeting.php"><i class="fa-camera"></i> &nbsp;Net Meeting</a> </li>
+            <li> <a href="/online_dev_tools.htm"> <i class="dev-tools-menu" style="opacity:.5"></i> Tools </a> </li>
+            <li> <a href="/articles/index.php"><i class="icon icon-file-text-o"></i> &nbsp;Articles</a> </li>            
+            <li class="top-icons">
+              <ul class="social-icons">
+              <li class="facebook"><a href="https://www.facebook.com/tutorialspointindia" target="_blank" rel="nofollow" data-placement="bottom" title="tutorialspoint @ Facebook">Facebook</a></li>
+              <li class="googleplus"><a href="https://plus.google.com/u/0/116678774017490391259/posts" target="_blank" rel="nofollow" data-placement="bottom" title="tutorialspoint @ Google+">Google+</a></li>
+              <li class="twitter"><a href="https://www.twitter.com/tutorialspoint" target="_blank" rel="nofollow" data-placement="bottom" title="tutorialspoint @ Twitter">Twitter</a></li>
+              <li class="linkedin"><a href="https://www.linkedin.com/company/tutorialspoint" target="_blank" rel="nofollow" data-placement="bottom" title="tutorialspoint @ Linkedin">Linkedin</a></li>
+              <li class="youtube"><a href="https://www.youtube.com/channel/UCVLbzhxVTiTLiVKeGV7WEBg" target="_blank" rel="nofollow" data-placement="bottom" title="tutorialspoint YouTube">YouTube</a></li>
+              </ul>
+           </li>
+         </ul>
+      </nav>
+    </div>
+     <div class="sidenav" id="mySidenav">
+     <div class="navbar nav-main">
+      <div class="container">
+         <nav class="nav-main mega-menu">
+            <ul class="nav nav-pills nav-main" id="mainMenu">
+               <li class="dropdown no-sub-menu"> <a class="dropdown" href="index.htm"><i class="icon icon-home"></i> Home</a> </li>   
+               <li class="dropdown no-sub-menu"><a class="dropdown" href="/questions/index.php"><i class="fa fa-send"></i> Q/A </a> </li>
+               <li class="dropdown"><a class="dropdown" href="tutorialslibrary.htm"><span class="tut-lib"> Library </span></a></li>
+               <li class="dropdown no-sub-menu"><a class="dropdown" href="videotutorials/index.htm"><i class="fa-toggle-right"></i> Videos </a></li>
+               <li class="dropdown no-sub-menu"><a class="dropdown" href="tutor_connect/index.php"><i class="fa-user"> </i> Tutors</a></li>
+               <li class="dropdown no-sub-menu"><a class="dropdown" href="codingground.htm"><i class="fa-code"></i> Coding Ground </a> </li>
+               <li class="dropdown no-sub-menu"><a class="dropdown" href="https://store.tutorialspoint.com/"><i class="fa-usd"></i> Store </a> </li>
+               <li class="dropdown no-sub-menu">
+                  <div class="searchform-popup">
+                     <input class="header-search-box" type="text" id="search-string" name="q" placeholder="Search your favorite tutorials..." onfocus="if (this.value == 'Search your favorite tutorials...') {this.value = '';}" onblur="if (this.value == '') {this.value = 'Search your favorite tutorials...';}" autocomplete="off">
+                     <div class="magnifying-glass"><i class="icon-search"></i> Search </div>
+                 </div>
+               </li>
+            </ul>
+         </nav>
+        </div>
+      </div>	
+     </div>	
+   </div>	
+</header>
+<div style="clear:both;"></div>
+<div role="main" class="main">
+<div class="container">
+<div class="row">
+<div class="col-md-2">
+<aside class="sidebar">
+<div class="mini-logo">
+<img src="/management_concepts/images/project-mini-logo.jpg" alt="Management Concepts" />
+</div>
+<ul class="nav nav-list primary left-menu" >
+<li class="heading">Project Management Concepts</li>
+<li><a href="/management_concepts/index.htm">Project Management Home</a></li>
+<li><a href="/management_concepts/activity_based_costing.htm">Activity Based Costing</a></li>
+<li><a href="/management_concepts/agile_project_management.htm">Agile Project Management</a></li>
+<li><a href="/management_concepts/basic_management_skills.htm">Basic Management Skills</a></li>
+<li><a href="/management_concepts/basic_quality_tools.htm">Basic Quality Tools</a></li>
+<li><a href="/management_concepts/benchmarking_process.htm">Benchmarking Process</a></li>
+<li><a href="/management_concepts/cause_and_effect_diagram.htm">Cause and Effect Diagram</a></li>
+<li><a href="/management_concepts/change_management_process.htm">Change Management Process</a></li>
+<li><a href="/management_concepts/communication_blockers.htm">Communication Blockers</a></li>
+<li><a href="/management_concepts/communication_channels.htm">Communication Channels</a></li>
+<li><a href="/management_concepts/communication_methods.htm">Communication Methods</a></li>
+<li><a href="/management_concepts/communication_models.htm">Communication Models</a></li>
+<li><a href="/management_concepts/communications_management.htm">Communications Management</a></li>
+<li><a href="/management_concepts/conflict_management.htm">Conflict Management</a></li>
+<li><a href="/management_concepts/crisis_management.htm">Crisis Management</a></li>
+<li><a href="/management_concepts/critical_chain_scheduling.htm">Critical Chain Scheduling</a></li>
+<li><a href="/management_concepts/critical_path_method.htm">Critical Path Method</a></li>
+<li><a href="/management_concepts/decision_making_process.htm">Decision Making Process</a></li>
+<li><a href="/management_concepts/design_of_experiment.htm">Design of Experiment</a></li>
+<li><a href="/management_concepts/effective_communication_skills.htm">Effective Communication Skills</a></li>
+<li><a href="/management_concepts/effective_presentation_skills.htm">Effective Presentation Skills</a></li>
+<li><a href="/management_concepts/enterprise_resource_planning.htm">Enterprise Resource Planning</a></li>
+<li><a href="/management_concepts/event_chain_methodology.htm">Event Chain Methodology</a></li>
+<li><a href="/management_concepts/extreme_project_management.htm">Extreme Project Management</a></li>
+<li><a href="/management_concepts/gantt_chart_tool.htm">Gantt Chart Tool</a></li>
+<li><a href="/management_concepts/just_in_time_manufacturing.htm">Just-In-Time Manufacturing</a></li>
+<li><a href="/management_concepts/knowledge_management.htm">Knowledge Management</a></li>
+<li><a href="/management_concepts/leads_lags_floats.htm">Leads, Lags and Floats</a></li>
+<li><a href="/management_concepts/management_best_practices.htm">Management Best Practices </a></li>
+<li><a href="/management_concepts/management_styles.htm">Management Styles</a></li>
+<li><a href="/management_concepts/management_by_objectives.htm">Management by Objectives</a></li>
+<li><a href="/management_concepts/monte_carlo_analysis.htm">Monte Carlo Analysis</a></li>
+<li><a href="/management_concepts/motivation_theories.htm">Motivation Theories</a></li>
+<li><a href="/management_concepts/negotiation_skills.htm">Negotiation Skills</a></li>
+<li><a href="/management_concepts/organizational_structures.htm">Organizational Structures</a></li>
+<li><a href="/management_concepts/pert_estimation_technique.htm">PERT Estimation Technique</a></li>
+<li><a href="/management_concepts/prince2_project_methodology.htm">PRINCE2 Project Methodology</a></li>
+<li><a href="/management_concepts/pareto_chart_tool.htm">Pareto Chart  Tool</a></li>
+<li><a href="/management_concepts/powerful_leadership_skills.htm">Powerful Leadership Skills</a></li>
+<li><a href="/management_concepts/process_based_management.htm">Process Based Management</a></li>
+<li><a href="/management_concepts/procurement_documents.htm">Procurement Documents</a></li>
+<li><a href="/management_concepts/procurement_management.htm">Procurement Management</a></li>
+<li><a href="/management_concepts/project_activity_diagram.htm">Project Activity Diagram</a></li>
+<li><a href="/management_concepts/project_charter.htm">Project Charter</a></li>
+<li><a href="/management_concepts/project_contract_types.htm">Project Contract Types</a></li>
+<li><a href="/management_concepts/project_cost_control.htm">Project Cost Control</a></li>
+<li><a href="/management_concepts/project_kick_off_meeting.htm">Project Kick-off Meeting</a></li>
+<li><a href="/management_concepts/project_lessons_learned.htm">Project Lessons Learned</a></li>
+<li><a href="/management_concepts/project_management_methodologies.htm">Project Management Methodologies</a></li>
+<li><a href="/management_concepts/project_management_office.htm">Project Management Office</a></li>
+<li><a href="/management_concepts/project_management_processes.htm">Project Management Processes</a></li>
+<li><a href="/management_concepts/project_management_tools.htm">Project Management Tools</a></li>
+<li><a href="/management_concepts/project_management_triangle.htm">Project Management Triangle</a></li>
+<li><a href="/management_concepts/project_manager_goals.htm">Project Manager Goals</a></li>
+<li><a href="/management_concepts/project_portfolio_management.htm">Project Portfolio Management</a></li>
+<li><a href="/management_concepts/project_quality_plan.htm">Project Quality Plan</a></li>
+<li><a href="/management_concepts/project_records_management.htm">Project Records Management</a></li>
+<li><a href="/management_concepts/project_risk_categories.htm">Project Risk Categories</a></li>
+<li><a href="/management_concepts/project_risk_management.htm">Project Risk Management</a></li>
+<li><a href="/management_concepts/project_scope_definition.htm">Project Scope Definition</a></li>
+<li><a href="/management_concepts/project_selection_method.htm">Project Selection Method</a></li>
+<li><a href="/management_concepts/project_success_criteria.htm">Project Success Criteria</a></li>
+<li><a href="/management_concepts/project_time_management.htm">Project Time Management</a></li>
+<li><a href="/management_concepts/project_workforce_management.htm">Project Workforce Management</a></li>
+<li><a href="/management_concepts/project_management_softwares.htm">Project Management Softwares</a></li>
+<li><a href="/management_concepts/quality_control_assurance.htm">QC and QA Processes</a></li>
+<li><a href="/management_concepts/raci_chart_tool.htm">RACI Chart Tool</a></li>
+<li><a href="/management_concepts/recognition_and_rewards.htm">Recognition and Rewards</a></li>
+<li><a href="/management_concepts/requirement_collection.htm">Requirement Collection</a></li>
+<li><a href="/management_concepts/resource_leveling.htm">Resource Leveling</a></li>
+<li><a href="/management_concepts/staffing_management_plan.htm">Staffing Management Plan</a></li>
+<li><a href="/management_concepts/stakeholder_management.htm">Stakeholder Management</a></li>
+<li><a href="/management_concepts/statement_of_work.htm">Statement of Work (SOW)</a></li>
+<li><a href="/management_concepts/stress_management_techniques.htm">Stress Management Techniques</a></li>
+<li><a href="/management_concepts/structured_brainstorming.htm">Structured Brainstorming</a></li>
+<li><a href="/management_concepts/succession_planning.htm">Succession Planning</a></li>
+<li><a href="/management_concepts/supply_chain_management.htm">Supply Chain Management</a></li>
+<li><a href="/management_concepts/team_building_program.htm">Team Building Program</a></li>
+<li><a href="/management_concepts/team_motivation.htm">Team Motivation</a></li>
+<li><a href="/management_concepts/the_balanced_scorecard.htm">The Balanced Scorecard</a></li>
+<li><a href="/management_concepts/the_halo_effect.htm">The Halo Effect</a></li>
+<li><a href="/management_concepts/the_make_or_buy_decision.htm">The Make or Buy Decision</a></li>
+<li><a href="/management_concepts/the_rule_of_seven.htm">The Rule of Seven</a></li>
+<li><a href="/management_concepts/the_virtual_team.htm">The Virtual Team</a></li>
+<li><a href="/management_concepts/total_productive_maintenance.htm">Total Productive Maintenance</a></li>
+<li><a href="/management_concepts/total_quality_management.htm">Total Quality Management</a></li>
+<li><a href="/management_concepts/traditional_project_management.htm">Traditional Project Management</a></li>
+<li><a href="/management_concepts/work_breakdown_structure.htm">Work Breakdown Structure</a></li>
+</ul>
+<ul class="nav nav-list primary left-menu" >
+<li class="heading">Useful Resource</li>
+<li><a href="/management_concepts/management_concepts_quick_guide.htm">Management Concepts - Quick Guide</a></li>
+<li><a href="/management_concepts/management_concepts_useful_resources.htm">Management Concepts - Resources</a></li>
+<li><a href="/management_concepts/management_concepts_discussion.htm">Management Concepts - Discussion</a></li>
+</ul>
+<ul class="nav nav-list primary push-bottom left-menu special">
+<li class="sreading">Selected Reading</li>
+<li><a target="_top" href="/upsc_ias_exams.htm">UPSC IAS Exams Notes</a></li>
+<li><a target="_top" href="/developers_best_practices/index.htm">Developer's Best Practices</a></li>
+<li><a target="_top" href="/questions_and_answers.htm">Questions and Answers</a></li>
+<li><a target="_top" href="/effective_resume_writing.htm">Effective Resume Writing</a></li>
+<li><a target="_top" href="/hr_interview_questions/index.htm">HR Interview Questions</a></li>
+<li><a target="_top" href="/computer_glossary.htm">Computer Glossary</a></li>
+<li><a target="_top" href="/computer_whoiswho.htm">Who is Who</a></li>
+</ul>
+</aside>
+</div>
+<!-- PRINTING STARTS HERE -->
+<div class="row">
+<div class="content">
+<div class="col-md-7 middle-col">
+<h1>Critical Path Method</h1>
+<hr />
+<div style="padding-bottom:5px;padding-left:10px;text-align: center;">Advertisements</div>
+<div style="text-align: center;">
+<script type="text/javascript"><!--
+google_ad_client = "pub-7133395778201029";
+google_ad_width = 468;
+google_ad_height = 60;
+google_ad_format = "468x60_as";
+google_ad_type = "image";
+google_ad_channel = "";
+//--></script>
+<script type="text/javascript"
+src="https://pagead2.googlesyndication.com/pagead/show_ads.js"> 
+</script>
+</div>
+<hr>
+<div class="pre-btn">
+<a href="/management_concepts/critical_chain_scheduling.htm"><i class="icon icon-arrow-circle-o-left big-font"></i> Previous Page</a>
+</div>
+<div class="nxt-btn">
+<a href="/management_concepts/decision_making_process.htm">Next Page <i class="icon icon-arrow-circle-o-right big-font"></i>&nbsp;</a>
+</div>
+<div class="clearer"></div>
+<hr>
+<h2>Introduction</h2>
+<p>If you have been into project management, I'm sure you have already heard the term 'critical path method.'</p>
+<p>If you are new to the subject, it is best to start with understanding the 'critical path' and then move on to the 'critical path method.'</p>
+<p>Critical path is the sequential activities from start to the end of a project. Although many projects have only one critical path, some projects may have more than one critical paths depending on the flow logic used in the project.</p>
+<p>If there is a delay in any of the activities under the critical path, there will be a delay of the project deliverables.</p>
+<p>Most of the times, if such delay is occurred, project acceleration or re-sequencing is done in order to achieve the deadlines.</p>
+<p>Critical path method is based on mathematical calculations and it is used for scheduling project activities. This method was first introduced in 1950s as a joint venture between Remington Rand Corporation and DuPont Corporation.</p>
+<p>The initial critical path method was used for managing plant maintenance projects. Although the original method was developed for construction work, this method can be used for any project where there are interdependent activities.</p>
+<p>In the critical path method, the critical activities of a program or a project are identified. These are the activities that have a direct impact on the completion date of the project.</p>
+<img src="/management_concepts/images/critical_path_diagram .jpg" alt="Critical Path Diagram" />
+<h2>Key Steps in Critical Path Method</h2>
+<p>Let's have a look at how critical path method is used in practice. The process of using critical path method in project planning phase has six steps.</p>
+<h3>Step 1: Activity specification</h3>
+<p>You can use the Work Breakdown Structure (WBS) to identify the activities involved in the project. This is the main input for the critical path method.</p>
+<p>In activity specification, only the higher-level activities are selected for critical path method.</p>
+<p>When detailed activities are used, the critical path method may become too complex to manage and maintain.</p>
+<h3>Step 2: Activity sequence establishment</h3>
+<p>In this step, the correct activity sequence is established. For that, you need to ask three questions for each task of your list.</p>
+<ul class="list">
+<li><p>Which tasks should take place before this task happens.</p></li>
+<li><p>Which tasks should be completed at the same time as this task.</p></li>
+<li><p>Which tasks should happen immediately after this task.</p></li>
+</ul>
+<h3>Step 3: Network diagram</h3>
+<p>Once the activity sequence is correctly identified, the network diagram can be drawn (refer to the sample diagram above).</p>
+<p>Although the early diagrams were drawn on paper, there are a number of computer softwares, such as Primavera, for this purpose nowadays.</p>
+<h3>Step 4: Estimates for each activity</h3>
+<p>This could be a direct input from the WBS based estimation sheet. Most of the companies use 3-point estimation method or COCOMO based (function points based) estimation methods for tasks estimation.</p>
+<p>You can use such estimation information for this step of the process.</p>
+<h3>Step 5: Identification of the critical path</h3>
+<p>For this, you need to determine four parameters of each activity of the network.</p>
+<ul class="list">
+<li><p>Earliest start time (ES) - The earliest time an activity can start once the previous dependent activities are over.</p></li>
+<li><p>Earliest finish time (EF) - ES + activity duration.</p></li>
+<li><p>Latest finish time (LF) - The latest time an activity can finish without delaying the project.</p></li>
+<li><p>Latest start time (LS) - LF - activity duration.</p></li>
+</ul>
+<p>The float time for an activity is the time between the earliest (ES) and the latest (LS) start time or between the earliest (EF) and latest (LF) finish times.</p>
+<p>During the float time, an activity can be delayed without delaying the project finish date.</p>
+<p>The critical path is the longest path of the network diagram. The activities in the critical path have an effect on the deadline of the project. If an activity of this path is delayed, the project will be delayed.</p>
+<p>In case if the project management needs to accelerate the project, the times for critical path activities should be reduced.</p>
+<h3>Step 6: Critical path diagram to show project progresses</h3>
+<p>Critical path diagram is a live artefact. Therefore, this diagram should be updated with actual values once the task is completed.</p>
+<p>This gives more realistic figure for the deadline and the project management can know whether they are on track regarding the deliverables.</p>
+<h2>Advantages of Critical Path Method</h2>
+<p>Following are advantages of critical path methods:</p>
+<ul class="list">
+<li><p>Offers a visual representation of the project activities.</p></li>
+<li><p>Presents the time to complete the tasks and the overall project.</p></li>
+<li><p>Tracking of critical activities.</p></li>
+</ul>
+<h2>Conclusion</h2>
+<p>Critical path identification is required for any project-planning phase. This gives the project management the correct completion date of the overall project and the flexibility to float activities.</p>
+<p>A critical path diagram should be constantly updated with actual information when the project progresses in order to refine the activity length/project duration predictions.</p>
+<hr>
+<div class="pre-btn">
+<a href="/management_concepts/critical_chain_scheduling.htm"><i class="icon icon-arrow-circle-o-left big-font"></i> Previous Page</a>
+</div>
+<div class="print-btn center">
+<a href="/cgi-bin/printpage.cgi" target="_blank"><i class="icon icon-print big-font"></i> Print</a>
+</div>
+<div class="pdf-btn">
+<a href="/management_concepts/pdf/critical_path_method.pdf" title="Critical Path Method" target="_blank"><i class="icon icon-file-pdf-o big-font"></i> PDF</a>
+</div>
+<div class="nxt-btn">
+<a href="/management_concepts/decision_making_process.htm">Next Page <i class="icon icon-arrow-circle-o-right big-font"></i>&nbsp;</a>
+</div>
+<hr>
+<!-- PRINTING ENDS HERE -->
+<div class="bottomgooglead">
+<div class="bottomadtag">Advertisements</div>
+<script><!--
+var width = 580;
+var height = 400;
+var format = "580x400_as";
+if( window.innerWidth < 468 ){
+   width = 300;
+   height = 250;
+   format = "300x250_as";
+}
+google_ad_client = "pub-7133395778201029";
+google_ad_width = width;
+google_ad_height = height;
+google_ad_format = format;
+google_ad_type = "image";
+google_ad_channel ="";
+//--></script>
+<script src="https://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script>
+</div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-3" id="rightbar">
+<div class="simple-ad">
+<a href="javascript:void(0)" onclick="var sTop = window.screen.height/2-(218); var sLeft = window.screen.width/2-(313);window.open('https://www.facebook.com/sharer.php?u=' + 'https://www.tutorialspoint.com/management_concepts/critical_path_method.htm','sharer','toolbar=0,status=0,width=626,height=456,top='+sTop+',left='+sLeft);return false;">
+<img src="/images/facebookIcon.jpg" alt="img" />
+</a>
+<a  href="javascript:void(0)" onclick="var sTop = window.screen.height/2-(218); var sLeft = window.screen.width/2-(313);window.open('https://twitter.com/share?url=' + 'https://www.tutorialspoint.com/management_concepts/critical_path_method.htm','sharer','toolbar=0,status=0,width=626,height=456,top='+sTop+',left='+sLeft);return false;">
+<img src="/images/twitterIcon.jpg" alt="img" />
+</a>
+<a  href="javascript:void(0)" onclick="var sTop = window.screen.height/2-(218); var sLeft = window.screen.width/2-(313);window.open('https://www.linkedin.com/cws/share?url=' + 'https://www.tutorialspoint.com/management_concepts/critical_path_method.htm&amp;title='+ document.title,'sharer','toolbar=0,status=0,width=626,height=456,top='+sTop+',left='+sLeft);return false;">
+<img src="/images/linkedinIcon.jpg" alt="img" />
+</a>
+<a  href="javascript:void(0)" onclick="var sTop = window.screen.height/2-(218); var sLeft = window.screen.width/2-(313);window.open('https://plus.google.com/share?url=https://www.tutorialspoint.com/management_concepts/critical_path_method.htm','sharer','toolbar=0,status=0,width=626,height=456,top='+sTop+',left='+sLeft);return false;">
+<img src="/images/googlePlusIcon.jpg" alt="img" />
+</a>
+<a  href="javascript:void(0)" onclick="var sTop = window.screen.height/2-(218); var sLeft = window.screen.width/2-(313);window.open('https://www.stumbleupon.com/submit?url=https://www.tutorialspoint.com/management_concepts/critical_path_method.htm&amp;title='+ document.title,'sharer','toolbar=0,status=0,width=626,height=456,top='+sTop+',left='+sLeft);return false;">
+<img src="/images/StumbleUponIcon.jpg" alt="img" />
+</a>
+<a  href="javascript:void(0)" onclick="var sTop = window.screen.height/2-(218); var sLeft = window.screen.width/2-(313);window.open('https://reddit.com/submit?url=https://www.tutorialspoint.com/management_concepts/critical_path_method.htm&amp;title='+ document.title,'sharer','toolbar=0,status=0,width=626,height=656,top='+sTop+',left='+sLeft);return false;">
+<img src="/images/reddit.jpg" alt="img" />
+</a>
+</div>
+<div class="rightgooglead">
+<script><!--
+google_ad_client = "pub-7133395778201029";
+google_ad_width = 300;
+google_ad_height = 250;
+google_ad_format = "300x250_as";
+google_ad_type = "image";
+google_ad_channel ="";
+//--></script>
+<script src="https://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script>
+</div>
+<div class="rightgooglead">
+<script><!--
+google_ad_client = "pub-7133395778201029";
+google_ad_width = 300;
+google_ad_height = 600;
+google_ad_format = "300x600_as";
+google_ad_type = "image";
+google_ad_channel ="";
+//--></script>
+<script src="https://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script>
+</div>
+<div class="rightgooglead">
+<script><!--
+google_ad_client = "ca-pub-2537027957187252";
+/* Right Side Ad */
+google_ad_slot = "right_side_ad";
+google_ad_width = 300;
+google_ad_height = 250;
+//-->
+</script>
+<script src="https://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="footer-copyright">
+<div class="container">
+<div class="row">
+<div class="col-md-1">
+<a href="index.htm" class="logo"> <img alt="Tutorials Point" class="img-responsive" src="/scripts/img/logo-footer.png"> </a>
+</div>
+<div class="col-md-4 col-sm-12 col-xs-12">
+   <nav id="sub-menu">
+      <ul>
+         <li><a href="/about/faq.htm">FAQ's</a></li>
+         <li><a href="/about/about_privacy.htm#cookies">Cookies Policy</a></li>
+         <li><a href="/about/contact_us.htm">Contact</a></li>
+      </ul>
+   </nav>
+</div>
+<div class="col-md-3 col-sm-12 col-xs-12">
+<p>&copy; Copyright 2019. All Rights Reserved.</p>
+</div>
+<div class="col-md-4 col-sm-12 col-xs-12">
+   <div class="news-group">
+      <input type="text" class="form-control-foot search" name="textemail" id="textemail" autocomplete="off" placeholder="Enter email for newsletter" onfocus="if (this.value == 'Enter email for newsletter...') {this.value = '';}" onblur="if (this.value == '') {this.value = 'Enter email for newsletter...';}">
+      <span class="input-group-btn"> <button class="btn btn-default btn-footer" id="btnemail" type="submit" onclick="javascript:void(0);">go</button> </span>
+      <div id="newsresponse"></div>
+   </div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Libs -->
+<script src="/theme/js/custom-min.js?v=7"></script>
+<script src="https://www.google-analytics.com/urchin.js">
+</script>
+<script>
+_uacct = "UA-232293-6";
+urchinTracker();
+$('.pg-icon').click(function(){
+   $('.wrapLoader').show();
+});
+</script>
+</div>
+</body>
+</html>
